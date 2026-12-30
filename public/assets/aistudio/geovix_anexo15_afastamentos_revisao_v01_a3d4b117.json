@@ -1,0 +1,197 @@
+{
+  "documento": "PDU Vitória — Anexo 15, Tabela 01, Folha 01",
+  "tipo": "tabela_auxiliar_afastamentos_por_altura",
+  "status": "transcricao_documental_pendente_validacao_vigencia",
+  "nao_ativar_automaticamente": true,
+  "unidade": "metro",
+  "faixas": [
+    {
+      "altura_min_exclusiva_m": null,
+      "altura_max_inclusiva_m": 6,
+      "afastamento_lateral_m": 1.5,
+      "afastamento_fundos_m": 3.0
+    },
+    {
+      "altura_min_exclusiva_m": 6,
+      "altura_max_inclusiva_m": 9,
+      "afastamento_lateral_m": 1.8,
+      "afastamento_fundos_m": 3.1
+    },
+    {
+      "altura_min_exclusiva_m": 9,
+      "altura_max_inclusiva_m": 12,
+      "afastamento_lateral_m": 2.25,
+      "afastamento_fundos_m": 3.55
+    },
+    {
+      "altura_min_exclusiva_m": 12,
+      "altura_max_inclusiva_m": 15,
+      "afastamento_lateral_m": 2.7,
+      "afastamento_fundos_m": 4.0
+    },
+    {
+      "altura_min_exclusiva_m": 15,
+      "altura_max_inclusiva_m": 18,
+      "afastamento_lateral_m": 3.15,
+      "afastamento_fundos_m": 4.45
+    },
+    {
+      "altura_min_exclusiva_m": 18,
+      "altura_max_inclusiva_m": 21,
+      "afastamento_lateral_m": 3.6,
+      "afastamento_fundos_m": 4.8
+    },
+    {
+      "altura_min_exclusiva_m": 21,
+      "altura_max_inclusiva_m": 24,
+      "afastamento_lateral_m": 3.9,
+      "afastamento_fundos_m": 5.1
+    },
+    {
+      "altura_min_exclusiva_m": 24,
+      "altura_max_inclusiva_m": 27,
+      "afastamento_lateral_m": 4.25,
+      "afastamento_fundos_m": 5.45
+    },
+    {
+      "altura_min_exclusiva_m": 27,
+      "altura_max_inclusiva_m": 30,
+      "afastamento_lateral_m": 4.55,
+      "afastamento_fundos_m": 5.75
+    },
+    {
+      "altura_min_exclusiva_m": 30,
+      "altura_max_inclusiva_m": 33,
+      "afastamento_lateral_m": 4.9,
+      "afastamento_fundos_m": 6.1
+    },
+    {
+      "altura_min_exclusiva_m": 33,
+      "altura_max_inclusiva_m": 36,
+      "afastamento_lateral_m": 5.2,
+      "afastamento_fundos_m": 6.4
+    },
+    {
+      "altura_min_exclusiva_m": 36,
+      "altura_max_inclusiva_m": 39,
+      "afastamento_lateral_m": 5.55,
+      "afastamento_fundos_m": 6.75
+    },
+    {
+      "altura_min_exclusiva_m": 39,
+      "altura_max_inclusiva_m": 42,
+      "afastamento_lateral_m": 5.85,
+      "afastamento_fundos_m": 7.05
+    },
+    {
+      "altura_min_exclusiva_m": 42,
+      "altura_max_inclusiva_m": 45,
+      "afastamento_lateral_m": 6.2,
+      "afastamento_fundos_m": 7.4
+    },
+    {
+      "altura_min_exclusiva_m": 45,
+      "altura_max_inclusiva_m": 48,
+      "afastamento_lateral_m": 6.5,
+      "afastamento_fundos_m": 7.7
+    },
+    {
+      "altura_min_exclusiva_m": 48,
+      "altura_max_inclusiva_m": 51,
+      "afastamento_lateral_m": 6.85,
+      "afastamento_fundos_m": 8.05
+    },
+    {
+      "altura_min_exclusiva_m": 51,
+      "altura_max_inclusiva_m": 54,
+      "afastamento_lateral_m": 7.15,
+      "afastamento_fundos_m": 8.35
+    },
+    {
+      "altura_min_exclusiva_m": 54,
+      "altura_max_inclusiva_m": 57,
+      "afastamento_lateral_m": 7.5,
+      "afastamento_fundos_m": 8.7
+    },
+    {
+      "altura_min_exclusiva_m": 57,
+      "altura_max_inclusiva_m": 60,
+      "afastamento_lateral_m": 7.8,
+      "afastamento_fundos_m": 9.0
+    },
+    {
+      "altura_min_exclusiva_m": 60,
+      "altura_max_inclusiva_m": 63,
+      "afastamento_lateral_m": 8.15,
+      "afastamento_fundos_m": 9.35
+    },
+    {
+      "altura_min_exclusiva_m": 63,
+      "altura_max_inclusiva_m": 66,
+      "afastamento_lateral_m": 8.45,
+      "afastamento_fundos_m": 9.65
+    },
+    {
+      "altura_min_exclusiva_m": 66,
+      "altura_max_inclusiva_m": 69,
+      "afastamento_lateral_m": 8.8,
+      "afastamento_fundos_m": 10.0
+    },
+    {
+      "altura_min_exclusiva_m": 69,
+      "altura_max_inclusiva_m": 72,
+      "afastamento_lateral_m": 9.1,
+      "afastamento_fundos_m": 10.3
+    },
+    {
+      "altura_min_exclusiva_m": 72,
+      "altura_max_inclusiva_m": 75,
+      "afastamento_lateral_m": 9.45,
+      "afastamento_fundos_m": 10.65
+    },
+    {
+      "altura_min_exclusiva_m": 75,
+      "altura_max_inclusiva_m": 78,
+      "afastamento_lateral_m": 9.75,
+      "afastamento_fundos_m": 10.95
+    },
+    {
+      "altura_min_exclusiva_m": 78,
+      "altura_max_inclusiva_m": 81,
+      "afastamento_lateral_m": 10.1,
+      "afastamento_fundos_m": 11.3
+    },
+    {
+      "altura_min_exclusiva_m": 81,
+      "altura_max_inclusiva_m": 84,
+      "afastamento_lateral_m": 10.4,
+      "afastamento_fundos_m": 11.6
+    },
+    {
+      "altura_min_exclusiva_m": 84,
+      "altura_max_inclusiva_m": 87,
+      "afastamento_lateral_m": 10.75,
+      "afastamento_fundos_m": 11.95
+    },
+    {
+      "altura_min_exclusiva_m": 87,
+      "altura_max_inclusiva_m": 90,
+      "afastamento_lateral_m": 11.05,
+      "afastamento_fundos_m": 12.25
+    }
+  ],
+  "acima_90_m": {
+    "base_altura_m": 90,
+    "base_lateral_m": 11.05,
+    "base_fundos_m": 12.25,
+    "acrescimo_m": 0.3,
+    "intervalo_altura_m": 3,
+    "regra_textual": "11,05m mais 0,30m a cada 3,00m (lateral); 12,25m mais 0,30m a cada 3,00m (fundos).",
+    "observacao": "A interpretação de alturas não múltiplas de 3 m acima de 90 m requer confirmação normativa; não interpolar automaticamente."
+  },
+  "observacoes": [
+    "Permite escalonamento vertical da edificação para aplicação dos afastamentos laterais e de fundos.",
+    "Aplicar apenas quando o Anexo 15 for juridicamente aplicável; verificar exceções, zonas e vigência.",
+    "Afastamento frontal deve vir da regra urbanística pertinente, não desta tabela."
+  ]
+}

@@ -1,0 +1,48 @@
+services:
+  valhalla:
+    image: ghcr.io/gis-ops/docker-valhalla/valhalla:3.5.1
+    container_name: geovix-valhalla-pmv
+    restart: unless-stopped
+    ports:
+      # Expor apenas na interface local (127.0.0.1); o acesso externo ocorre via Nginx HTTPS
+      - "127.0.0.1:8002:8002"
+    volumes:
+      # Diretório persistente para o arquivo PBF, valhalla_tiles.tar, admins.sqlite e valhalla.json
+      - ./custom_files:/custom_files
+    environment:
+      # Baixa automaticamente o recorte estadual caso ./custom_files não contenha *.osm.pbf
+      # Em rede institucional sem acesso direto à internet, pré-carregue ./custom_files/vitoria-rmgv.osm.pbf e deixe tile_urls vazio.
+      - tile_urls=https://download.geofabrik.de/south-america/brazil/sudeste-latest.osm.pbf
+      - use_tiles_ignore_pbf=True
+      - force_rebuild=False
+      - force_rebuild_elevation=False
+      - build_elevation=True
+      - build_admins=True
+      - build_time_zones=True
+      - build_tar=True
+      - serve_tiles=True
+      - server_threads=4
+      # Desabilita ações pesadas não utilizadas pelo GeoVix se desejar restringir superfície
+      - min_x=-40.42
+      - min_y=-20.42
+      - max_x=-40.22
+      - max_y=-20.18
+    deploy:
+      resources:
+        limits:
+          cpus: "4.0"
+          memory: 4G
+        reservations:
+          cpus: "1.0"
+          memory: 1G
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8002/status || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 45s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "25m"
+        max-file: "5"
